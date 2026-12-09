@@ -1,1 +1,132 @@
-# cozify
+<p align="center">
+  <img src="docs/icon.png" width="112" height="112" alt="COZIFY icon">
+</p>
+
+<h1 align="center">COZIFY</h1>
+
+<p align="center"><b>A cozy pixel campfire that lives on your taskbar.</b></p>
+
+<p align="center">
+One tiny fire, one tiny menu, one Uninstall button.<br>
+The flame runs faster when your PC works harder.
+</p>
+
+---
+
+## What it is
+
+A system tray campfire. Flame speed follows CPU usage, or GPU and memory if you prefer. Hover for live stats, right-click for settings. That is the whole app.
+
+---
+
+## The flame
+
+<p align="center"><i>Two styles, one live animation.</i></p>
+
+<table>
+<tr>
+<td width="50%" align="center">
+<img src="docs/screenshots/flame-color.png" alt="Color flame"><br>
+<b>Color</b><br>
+White-hot core, orange body, red edges. The default.
+</td>
+<td width="50%" align="center">
+<img src="docs/screenshots/flame-mono.png" alt="Mono flame"><br>
+<b>Mono</b><br>
+Monochrome, flips white or black with your Windows theme.
+</td>
+</tr>
+</table>
+
+---
+
+## The menu
+
+<p align="center"><i>Terminal-styled, and so is the About page.</i></p>
+
+<table>
+<tr>
+<td width="50%" align="center">
+<img src="docs/screenshots/menu.png" alt="COZIFY menu" width="360"><br>
+<b>Menu</b><br>
+Live stats with ASCII bars.
+</td>
+<td width="50%" align="center">
+<img src="docs/screenshots/about.png" alt="COZIFY about" width="360"><br>
+<b>About</b><br>
+Credits and links, as a terminal session.
+</td>
+</tr>
+</table>
+
+The menu opens beside the fire, never on top of it.
+
+---
+
+## Features
+
+**The fire** A live fire simulation that never repeats. Flames lick and fork, embers rise, and the fire grows taller and hotter as load climbs, the flame itself is the meter.
+
+**System monitor** CPU, GPU, memory, temperature and network, refreshed every second.
+
+**Flame styles** Color and Mono, switchable at any time.
+
+**Settings** Speed source, FPS limit, temperature unit, flame style, launch at startup. All of it persists.
+
+**Uninstall** One click removes the startup entry, the settings and the exe.
+
+---
+
+## Under the hood
+
+| Layer | Detail |
+| --- | --- |
+| Language | C# on .NET 9, Windows Forms |
+| Animation | Live fire simulation on a heat grid, random decay and wind |
+| Metrics | Windows performance counters |
+| Storage | One small settings file in AppData |
+| Size | About 49 MB self contained, 325 KB with the .NET 9 Desktop Runtime |
+
+No telemetry, no analytics, no network access.
+
+---
+
+## Platform
+
+Windows 10 and Windows 11. 64-bit only.
+
+---
+
+## Build
+
+```powershell
+dotnet build COZIFY/COZIFY.csproj -c Release
+```
+
+Self contained single file build:
+
+```powershell
+dotnet publish COZIFY/COZIFY.csproj -c Release -r win-x64 --self-contained true /p:PublishSingleFile=true /p:IncludeNativeLibrariesForSelfExtract=true /p:EnableCompressionInSingleFile=true
+```
+
+---
+
+## Credits
+
+Takes inspiration from RunCat, then goes its own way: lighter, cleaner and built around a pixel campfire.
+
+---
+
+## Made by
+
+**Shohail Mahmud**
+
+Instagram: [@shohailmahmud09](https://instagram.com/shohailmahmud09)
+
+Email: nirjonpc@gmail.com
+
+---
+
+## License
+
+Apache License 2.0. See [LICENSE](LICENSE) for the full text.
