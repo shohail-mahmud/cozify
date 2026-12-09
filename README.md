@@ -1,4 +1,4 @@
-<p align="center">
+[<p align="center">
   <img src="docs/icon.png" width="112" height="112" alt="COZIFY icon">
 </p>
 
@@ -130,3 +130,4 @@ Email: nirjonpc@gmail.com
 ## License
 
 Apache License 2.0. See [LICENSE](LICENSE) for the full text.
+](https://github.com/shohail-mahmud/cozify/tree/main)
