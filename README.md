@@ -126,18 +126,11 @@ Takes inspiration from RunCat, then goes its own way: lighter, cleaner and built
 <p align="center">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="docs/logo-white.png">
-    <img src="docs/logo.png" width="150" alt="Shohail Mahmud">
+    <img src="docs/logo.png" width="75" alt="Shohail Mahmud">
   </picture>
 </p>
 
 <p align="center"><b>Shohail Mahmud</b></p>
-
-Instagram: [@shohailmahmud09](https://instagram.com/shohailmahmud09)
-
-Email: nirjonpc@gmail.com
-
-Bugs and feature requests are easiest to send there.
-
 ---
 
 ## License
