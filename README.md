@@ -131,6 +131,13 @@ Takes inspiration from RunCat, then goes its own way: lighter, cleaner and built
 </p>
 
 <p align="center"><b>Shohail Mahmud</b></p>
+
+Instagram: [@shohailmahmud09](https://instagram.com/shohailmahmud09)
+
+Email: nirjonpc@gmail.com
+
+Bugs and feature requests are easiest to send there.
+
 ---
 
 ## License
